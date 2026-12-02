@@ -1,13 +1,17 @@
 {
- "version": "1.1",
+ "version": "1.2",
  "title": "Ускорение Stellaris",
  "title_en": "Stellaris speed-up",
- "game_version": "4.5.4",
+ "game_version": "4.5.4–4.6.1",
  "exe_sha256": [
-  "10d2613a392fe8ac7982701899dc2e43ebf4c1c721ea1baeba6c3fb25db36eb1"
+  "10d2613a392fe8ac7982701899dc2e43ebf4c1c721ea1baeba6c3fb25db36eb1",
+  "6b23d65a93d2a96b1544fed649d1f383a23e84dbe31082ee25897ab4cef0971c",
+  "9b78ebc26d2a11e08a9d19bd158cae23e3b01797eb96505c775311f375948c8f"
  ],
  "exe_builds": {
-  "10d2613a392fe8ac7982701899dc2e43ebf4c1c721ea1baeba6c3fb25db36eb1": "Steam"
+  "10d2613a392fe8ac7982701899dc2e43ebf4c1c721ea1baeba6c3fb25db36eb1": "Steam 4.5.4",
+  "6b23d65a93d2a96b1544fed649d1f383a23e84dbe31082ee25897ab4cef0971c": "Steam 4.6.0",
+  "9b78ebc26d2a11e08a9d19bd158cae23e3b01797eb96505c775311f375948c8f": "Steam 4.6.1"
  },
  "package": "stellaris_plugins.zip",
  "components": [
@@ -673,10 +677,15 @@
      "cmpc",
      "mode",
      "on"
+    ],
+    [
+     "cmpc",
+     "key",
+     "fast"
     ]
    ],
-   "description": "Условия вида «посчитать и сравнить с числом» запоминаются в пределах микротика. Расчёт условий дешевле на 18%.\r\n\r\nЕсли значение изменилось внутри того же микротика, условие увидит его в следующем; на практике это почти не заметно.\r\n\r\nМеняет ход игры. В режиме «Только точные» не ставится.",
-   "description_en": "Conditions like “count and compare with a number” are kept within a micro tick. Condition evaluation is 18% cheaper.\r\n\r\nIf a value changes within the same micro tick, the condition sees it in the next one; in practice this is hardly noticeable.\r\n\r\nChanges gameplay. Not installed in “Exact only” mode."
+   "description": "Условия вида «посчитать и сравнить с числом» запоминаются в пределах микротика. Расчёт условий дешевле на 18% в 4.5.4 и примерно на 8% в 4.6.1.\r\n\r\nИногда кэш отвечает не так, как ответила бы игра: в 4.5.4 — 0,17% повторных проверок, в 4.6.1 — около 0,8%. На практике это почти не заметно.\r\n\r\nМеняет ход игры. В режиме «Только точные» не ставится.",
+   "description_en": "Conditions like “count and compare with a number” are kept within a micro tick. Condition evaluation is 18% cheaper in 4.5.4 and about 8% cheaper in 4.6.1.\r\n\r\nSometimes the cache answers differently from the game: 0.17% of repeated checks in 4.5.4, about 0.8% in 4.6.1. In practice this is hardly noticeable.\r\n\r\nChanges gameplay. Not installed in “Exact only” mode."
   }
  ]
 }
